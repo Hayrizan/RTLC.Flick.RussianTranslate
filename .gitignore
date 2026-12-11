@@ -1,0 +1,21 @@
+# Build outputs
+/bin/
+/obj/
+
+# Large working drafts and local review exports (kept outside the public source repo)
+/drafts/
+
+# IDE and user-specific files
+/.vs/
+/.idea/
+*.user
+*.suo
+*.log
+
+# Local secrets and environment settings
+.env
+.env.*
+
+# Local game files and plugin installs
+/Flick_Data/
+/BepInEx/
